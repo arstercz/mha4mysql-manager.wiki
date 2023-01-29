@@ -8,3 +8,4 @@
     - [proxysql 模式切换示例](https://github.com/arstercz/mha4mysql-manager/wiki/2.3-proxysql-%E6%A8%A1%E5%BC%8F%E5%88%87%E6%8D%A2%E7%A4%BA%E4%BE%8B)  
     - [dns 模式切换示例](https://github.com/arstercz/mha4mysql-manager/wiki/2.4-dns-%E6%A8%A1%E5%BC%8F%E5%88%87%E6%8D%A2%E7%A4%BA%E4%BE%8B)  
   - [consul 配置示例](https://github.com/arstercz/mha4mysql-manager/wiki/3.-consul-%E9%85%8D%E7%BD%AE%E7%A4%BA%E4%BE%8B)  
+  - [如何启动 mha_manager 服务](https://github.com/arstercz/mha4mysql-manager/wiki/4.-%E5%A6%82%E4%BD%95%E5%90%AF%E5%8A%A8-mha_manager-%E6%9C%8D%E5%8A%A1)  
